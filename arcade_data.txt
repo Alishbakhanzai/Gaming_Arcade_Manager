@@ -1,0 +1,14 @@
+# Gaming Arcade Manager data file - shared by Main (console) and ArcadeUI (Swing).
+# P|id|name|score|gender   Q|queue ids (front first)   T|id|name|member ids   M|match   N|next match id
+P|101|Ali|100|boy
+P|102|Ahmed|70|boy
+P|103|Sara|50|girl
+P|104|Ayesha|80|girl
+P|105|Abdullah|60|boy
+P|106|Bilal|65|boy
+P|107|Usman|75|boy
+P|108|Maira|85|girl
+P|109|Hira|55|girl
+P|110|Zoya|95|girl
+Q|
+N|1
